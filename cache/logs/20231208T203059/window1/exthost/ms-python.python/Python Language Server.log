@@ -1,0 +1,43 @@
+2023-12-08 20:46:51.810 [info] [Info  - 20:46:51] (9488) Pylance language server 2023.11.10 (pyright 088ebaa5) starting
+2023-12-08 20:46:51.811 [info] [Info  - 20:46:51] (9488) Server root directory: /root/.vscode/extensions/ms-python.vscode-pylance-2023.11.10/dist
+2023-12-08 20:46:51.815 [info] [Info  - 20:46:51] (9488) Starting service instance "OLT-behavioral-emulator"
+2023-12-08 20:46:51.904 [info] [Info  - 20:46:51] (9488) Setting pythonPath for service "OLT-behavioral-emulator": "/bin/python3"
+2023-12-08 20:46:51.904 [info] [Info  - 20:46:51] (9488) Setting environmentName for service "OLT-behavioral-emulator": "3.10.12 (global)"
+2023-12-08 20:46:51.939 [info] [Info  - 20:46:51] (9488) Assuming Python version 3.10
+2023-12-08 20:46:52.075 [info] [Info  - 20:46:52] (9488) Found 4 source files
+2023-12-08 20:46:56.704 [info] [Info  - 20:46:56] (9488) [IDX(2)] Long operation: index execution environment /home/lukas/Área de Trabalho/OLT-behavioral-emulator (2088ms)
+2023-12-08 20:46:56.720 [info] [Info  - 20:46:56] (9488) [IDX(2)] Long operation: index packages /home/lukas/Área de Trabalho/OLT-behavioral-emulator (2129ms)
+2023-12-08 20:48:04.014 [info] [Info  - 20:48:04] (9488) Found 5 source files
+2023-12-08 20:51:33.856 [info] [Info  - 20:51:33] (9488) Found 6 source files
+2023-12-08 20:56:52.505 [info] [Info  - 20:56:52] (9488) Found 7 source files
+2023-12-08 20:58:36.749 [info] [Info  - 20:58:36] (9488) Found 8 source files
+2023-12-08 20:58:43.010 [info] [Info  - 20:58:43] (9488) Found 9 source files
+2023-12-08 20:59:03.319 [info] [Info  - 20:59:03] (9488) Found 10 source files
+2023-12-08 21:00:05.730 [info] [Info  - 21:00:05] (9488) Found 11 source files
+2023-12-08 21:02:30.697 [info] [Info  - 21:02:30] (9488) Found 12 source files
+2023-12-08 21:06:21.877 [info] [Info  - 21:06:21] (9488) Found 13 source files
+2023-12-08 21:06:39.702 [info] [Info  - 21:06:39] (9488) Found 14 source files
+2023-12-08 21:07:19.987 [info] [Info  - 21:07:19] (9488) Found 15 source files
+2023-12-08 21:08:11.033 [info] [Info  - 21:08:11] (9488) Found 16 source files
+2023-12-08 21:10:25.487 [info] [Info  - 21:10:25] (9488) Found 17 source files
+2023-12-08 21:10:37.372 [info] [Info  - 21:10:37] (9488) Found 18 source files
+2023-12-08 21:12:03.324 [info] [Info  - 21:12:03] (9488) Found 19 source files
+2023-12-08 21:12:15.767 [info] [Info  - 21:12:15] (9488) Found 20 source files
+2023-12-08 21:14:50.641 [info] [Info  - 21:14:50] (9488) Found 21 source files
+2023-12-08 21:15:36.546 [info] [Info  - 21:15:36] (9488) Found 22 source files
+2023-12-08 21:20:17.655 [info] [Info  - 21:20:17] (9488) Found 23 source files
+2023-12-08 21:23:08.106 [info] [Info  - 21:23:08] (9488) Found 24 source files
+2023-12-08 21:23:48.401 [info] [Info  - 21:23:48] (9488) Found 25 source files
+2023-12-08 21:24:06.722 [info] [Info  - 21:24:06] (9488) Found 26 source files
+2023-12-08 21:26:10.243 [info] [Info  - 21:26:10] (9488) Found 27 source files
+2023-12-08 21:27:07.310 [info] [Info  - 21:27:07] (9488) Found 28 source files
+2023-12-08 21:28:01.868 [info] [Info  - 21:28:01] (9488) Found 29 source files
+2023-12-08 21:31:02.249 [info] [Info  - 21:31:02] (9488) Found 30 source files
+2023-12-08 21:32:05.132 [info] [Info  - 21:32:05] (9488) Found 31 source files
+2023-12-08 21:33:21.904 [info] [Info  - 21:33:21] (9488) Found 32 source files
+2023-12-08 21:33:44.966 [info] [Info  - 21:33:44] (9488) Found 33 source files
+2023-12-08 21:34:06.382 [info] [Info  - 21:34:06] (9488) Found 34 source files
+2023-12-08 21:35:04.466 [info] [Info  - 21:35:04] (9488) Found 35 source files
+2023-12-08 21:35:42.381 [info] [Info  - 21:35:42] (9488) Found 36 source files
+2023-12-08 21:35:52.645 [info] [Info  - 21:35:52] (9488) Found 37 source files
+2023-12-08 21:36:07.888 [info] [Info  - 21:36:07] (9488) Found 38 source files

@@ -1,0 +1,7 @@
+2023-12-08 20:30:59.653 [info] update#setState idle
+2023-12-08 20:31:29.466 [info] update#setState checking for updates
+2023-12-08 20:31:29.468 [info] update#setState idle
+2023-12-08 20:47:02.702 [error] Blocked vscode-webview request vscode-webview://1mkr6m7950ipreurkc3qiip5hu85v1msrcj5tpp2lbdjrhpu43ec/index.html?id=68de056a-05a2-497b-9227-8fdbb6422889&origin=68de056a-05a2-497b-9227-8fdbb6422889&swVersion=4&extensionId=&platform=electron&vscode-resource-base-authority=vscode-resource.vscode-cdn.net&parentOrigin=vscode-file%3A%2F%2Fvscode-app
+2023-12-08 20:47:02.784 [error] CodeWindow: failed to load (reason: ERR_BLOCKED_BY_CLIENT, code: -20)
+2023-12-08 21:31:29.470 [info] update#setState checking for updates
+2023-12-08 21:31:29.474 [info] update#setState idle
