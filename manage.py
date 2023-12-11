@@ -1,3 +1,3 @@
-from terminal import Terminal
+from modules import _terminal
 
-Terminal()
+_terminal.Terminal()

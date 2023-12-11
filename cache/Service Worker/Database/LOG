@@ -1,2 +1,3 @@
-2023/12/08-20:31:03.739 1a67 Creating DB /home/lukas/Área de Trabalho/OLT-behavioral-emulator/cache/Service Worker/Database since it was missing.
-2023/12/08-20:31:03.744 1a67 Reusing MANIFEST /home/lukas/Área de Trabalho/OLT-behavioral-emulator/cache/Service Worker/Database/MANIFEST-000001
+2023/12/11-08:39:18.853 1845 Reusing MANIFEST /home/baia-13/Documentos/OLT-behavioral-emulator/cache/Service Worker/Database/MANIFEST-000001
+2023/12/11-08:39:18.853 1845 Recovering log #3
+2023/12/11-08:39:18.854 1845 Reusing old log /home/baia-13/Documentos/OLT-behavioral-emulator/cache/Service Worker/Database/000003.log 
