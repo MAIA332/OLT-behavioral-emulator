@@ -1,0 +1,43 @@
+2023-12-11 08:39:23.745 [info] Nível de log: Info
+2023-12-11 08:39:23.745 [info] Validando o git encontrado em: git
+2023-12-11 08:39:23.745 [info] Usando git ''2.34.1'' de ''git''
+2023-12-11 08:39:23.753 [info] > git rev-parse --show-toplevel [963ms]
+2023-12-11 08:39:23.786 [info] > git rev-parse --git-dir --git-common-dir [5ms]
+2023-12-11 08:39:23.797 [info] Open repository: /home/baia-13/Documentos/OLT-behavioral-emulator
+2023-12-11 08:39:23.827 [info] > git config --get commit.template [10ms]
+2023-12-11 08:39:23.841 [info] > git rev-parse --show-toplevel [18ms]
+2023-12-11 08:39:23.869 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [31ms]
+2023-12-11 08:39:23.884 [warning] ENOENT: no such file or directory, open '/home/baia-13/Documentos/OLT-behavioral-emulator/.git/refs/remotes/origin/main'
+2023-12-11 08:39:23.885 [info] > git rev-parse --show-toplevel [18ms]
+2023-12-11 08:39:23.917 [info] > git rev-parse refs/remotes/origin/main [34ms]
+2023-12-11 08:39:23.949 [info] > git rev-parse --show-toplevel [39ms]
+2023-12-11 08:39:23.982 [info] > git rev-parse --show-toplevel [12ms]
+2023-12-11 08:39:23.995 [info] > git rev-parse --show-toplevel [5ms]
+2023-12-11 08:39:24.434 [info] > git check-ignore -v -z --stdin [3ms]
+2023-12-11 08:39:24.700 [info] > git status -z -uall [754ms]
+2023-12-11 08:39:24.781 [info] > git config --get commit.template [42ms]
+2023-12-11 08:39:24.783 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2023-12-11 08:39:24.790 [warning] ENOENT: no such file or directory, open '/home/baia-13/Documentos/OLT-behavioral-emulator/.git/refs/remotes/origin/main'
+2023-12-11 08:39:24.793 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2023-12-11 08:39:25.155 [info] > git status -z -uall [354ms]
+2023-12-11 08:39:26.484 [info] > git config --get commit.template [8ms]
+2023-12-11 08:39:26.484 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2023-12-11 08:39:26.491 [warning] ENOENT: no such file or directory, open '/home/baia-13/Documentos/OLT-behavioral-emulator/.git/refs/remotes/origin/main'
+2023-12-11 08:39:26.492 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2023-12-11 08:39:26.808 [info] > git status -z -uall [309ms]
+2023-12-11 08:43:09.028 [info] > git config --get commit.template [8ms]
+2023-12-11 08:43:09.029 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2023-12-11 08:43:09.035 [warning] ENOENT: no such file or directory, open '/home/baia-13/Documentos/OLT-behavioral-emulator/.git/refs/remotes/origin/main'
+2023-12-11 08:43:09.037 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2023-12-11 08:43:09.360 [info] > git status -z -uall [316ms]
+2023-12-11 08:43:10.543 [info] > git show --textconv :README.md [14ms]
+2023-12-11 08:43:10.746 [info] > git ls-files --stage -- /home/baia-13/Documentos/OLT-behavioral-emulator/README.md [202ms]
+2023-12-11 08:43:10.757 [info] > git cat-file -s 98e6cd2673d906b750a7dfb513fd05492b4099b2 [2ms]
+2023-12-11 08:43:14.392 [info] > git config --get commit.template [11ms]
+2023-12-11 08:43:14.393 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2023-12-11 08:43:14.404 [warning] ENOENT: no such file or directory, open '/home/baia-13/Documentos/OLT-behavioral-emulator/.git/refs/remotes/origin/main'
+2023-12-11 08:43:14.406 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2023-12-11 08:43:14.726 [info] > git status -z -uall [312ms]
+2023-12-11 08:43:17.049 [info] > git show --textconv :README.md [10ms]
+2023-12-11 08:43:17.051 [info] > git ls-files --stage -- /home/baia-13/Documentos/OLT-behavioral-emulator/README.md [3ms]
+2023-12-11 08:43:17.061 [info] > git cat-file -s 98e6cd2673d906b750a7dfb513fd05492b4099b2 [1ms]

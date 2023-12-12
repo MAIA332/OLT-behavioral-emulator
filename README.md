@@ -17,7 +17,7 @@ Certifique-se de ter os seguintes requisitos instalados:
 
 2. Execute o script principal
 
-```python3 main.py```
+```python3 manage.py```
 
 
 
