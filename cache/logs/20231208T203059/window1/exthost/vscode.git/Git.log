@@ -3001,3 +3001,11 @@
 2023-12-08 21:37:36.908 [warning] ENOENT: no such file or directory, open '/home/lukas/Área de Trabalho/OLT-behavioral-emulator/.git/refs/remotes/origin/main'
 2023-12-08 21:37:36.911 [info] > git rev-parse refs/remotes/origin/main [3ms]
 2023-12-08 21:37:36.933 [info] > git status -z -uall [6ms]
+2023-12-08 21:38:10.102 [info] > git config --get commit.template [16ms]
+2023-12-08 21:38:10.104 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2023-12-08 21:38:10.116 [warning] ENOENT: no such file or directory, open '/home/lukas/Área de Trabalho/OLT-behavioral-emulator/.git/refs/remotes/origin/main'
+2023-12-08 21:38:10.118 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2023-12-08 21:38:10.148 [info] > git status -z -uall [20ms]
+2023-12-08 21:38:10.160 [info] > git ls-files --stage -- /home/lukas/Área de Trabalho/OLT-behavioral-emulator/terminal.py [13ms]
+2023-12-08 21:38:10.178 [info] > git cat-file -s 26564e4e44dd993435977b1b5cfae98d69467349 [3ms]
+2023-12-08 21:38:10.200 [info] > git show --textconv :terminal.py [2ms]
