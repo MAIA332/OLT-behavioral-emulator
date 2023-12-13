@@ -1,7 +1,0 @@
-2023-12-13 08:07:50.536 [info] [Info  - 08:07:50] (26483) Pylance language server 2023.11.10 (pyright 088ebaa5) starting
-2023-12-13 08:07:50.536 [info] [Info  - 08:07:50] (26483) Server root directory: /root/.vscode/extensions/ms-python.vscode-pylance-2023.11.10/dist
-2023-12-13 08:07:50.543 [info] [Info  - 08:07:50] (26483) Starting service instance "OLT-behavioral-emulator"
-2023-12-13 08:07:50.597 [info] [Info  - 08:07:50] (26483) Setting pythonPath for service "OLT-behavioral-emulator": "/bin/python3"
-2023-12-13 08:07:50.597 [info] [Info  - 08:07:50] (26483) Setting environmentName for service "OLT-behavioral-emulator": "3.10.12 (global)"
-2023-12-13 08:07:50.669 [info] [Info  - 08:07:50] (26483) Assuming Python version 3.10
-2023-12-13 08:07:50.879 [info] [Info  - 08:07:50] (26483) Found 76 source files
