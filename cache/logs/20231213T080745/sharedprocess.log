@@ -14,3 +14,4 @@
     at async E.stat (/snap/code/147/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:56:15732)
     at async Y.tb (/snap/code/147/usr/share/code/resources/app/out/vs/code/node/sharedProcess/sharedProcessMain.js:100:111319)
 2023-12-13 08:07:54.765 [info] Extension installed successfully: ms-ceintl.vscode-language-pack-pt-br
+2023-12-13 08:08:27.541 [error] [uncaught exception in sharedProcess]: Ocorreu um erro no sistema (ENOENT: no such file or directory, scandir '/home/baia-13/Documentos/OLT-behavioral-emulator/cache/clp/b8abadf4c2cd4860afc341c6956cd99f.pt-br'): Error: ENOENT: no such file or directory, scandir '/home/baia-13/Documentos/OLT-behavioral-emulator/cache/clp/b8abadf4c2cd4860afc341c6956cd99f.pt-br'
