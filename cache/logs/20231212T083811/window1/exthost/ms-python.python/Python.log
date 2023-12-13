@@ -1,0 +1,8 @@
+2023-12-12 08:38:13.689 [info] O experimento 'pythonRecommendTensorboardExt' está ativo
+2023-12-12 08:38:13.689 [info] O experimento 'pythonREPLSmartSend' está ativo
+2023-12-12 08:38:13.690 [info] O experimento 'pythonTestAdapter' está ativo
+2023-12-12 08:38:13.690 [info] Default formatter is set to null for workspace /home/baia-13/Documentos/OLT-behavioral-emulator
+2023-12-12 08:38:13.690 [info] Test server listening.
+2023-12-12 08:38:13.690 [info] Caminho do interpretador Python: /bin/python3
+2023-12-12 08:38:16.175 [info] Iniciando servidor de idiomas Pylance.
+2023-12-12 08:38:48.486 [info] Discover tests for workspace name: OLT-behavioral-emulator - uri: /home/baia-13/Documentos/OLT-behavioral-emulator/configs/fill.py

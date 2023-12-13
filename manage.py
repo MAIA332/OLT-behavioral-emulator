@@ -1,3 +1,6 @@
 from modules import _terminal
+import os
 
-_terminal.Terminal()
+basedir = current_directory = os.getcwd()
+
+_terminal.Terminal(basedir)
