@@ -801,7 +801,8 @@
                     },
                     {
                         "id": "workbench.action.navigateToLastEditLocation",
-                        "label": "&&Localização da Última Edição"
+                        "label": "&&Localização da Última Edição",
+                        "enabled": false
                     },
                     {
                         "id": "vscode.menubar.separator"
